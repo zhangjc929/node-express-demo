@@ -1,0 +1,19 @@
+{
+  "name": "node-express-demo",
+  "version": "1.0.0",
+  "description": "Demo Express app with REST tests for TeamCity",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest --ci --runInBand"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "express-list-endpoints": "^6.0.0",
+    "jest": "^29.7.0",
+    "jest-junit": "^16.0.0",
+    "supertest": "^7.0.0"
+  }
+}
